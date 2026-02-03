@@ -1,0 +1,29 @@
+h1{
+    text-align: center;
+    padding-top: 50px; ;
+    background-color: #311313;
+    padding: 24px 30px ;
+    color: white;
+    width: 400px;
+    margin: 100px auto;
+}
+body{
+    background-color: #408923;
+}
+.black{
+    width: 958px;
+    background: #000;
+    height: 636px;
+    margin: auto;
+    border: 10px solid #FF0606;
+}
+.green{
+    width: 816px;
+    height: 149px;
+    font-size: 20px;
+    font-weight: 700px;
+    margin: 30px;
+    padding: 54px 40px;
+    background: #1FE8B7;
+    
+}
